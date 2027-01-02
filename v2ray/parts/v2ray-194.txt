@@ -1,12 +1,16 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@167.17.69.231:19999#%40SystemNebula
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.40.57.134:19999#%40SystemNebula
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@79.176.255.9:19999#%40SystemNebula
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@67.220.73.178:19999#%40SystemNebula
+ss://eyJhZGQiOiJzZWxsdmlwdnBuLm15aXJhbjEucHciLCJhaWQiOiIwIiwiaG9zdCI6InNuYXBwLmlyIiwiaWQiOiI4YTkwYzZkNy01OGRhLTQyNDgtZDAyNC01NzRhMWQzZjMyNjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIyMDUzIiwicHMiOiJ0ZXN0M0BzZWxsX3ZpcHZwbiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiaHR0cCIsInYiOiIyIn0=#%40SystemNebula
+ss://32849afc-1632-4273-9db6-833dc02a7af7@free.miladiran1.shop:2001?security=none&amp;encryption=none&amp;headerType=http&amp;type=tcp#%40SystemNebula
+ss://563e4ed0-9473-4d66-aca8-e23c641042a6@free.miladiran1.shop:2002?security=none&amp;encryption=none&amp;headerType=http&amp;type=tcp#%40SystemNebula
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpydndENlNUNTZYMElxQ1Z4aW5ra3o3@54.36.209.221:22#%40SystemNebula
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuODdjTTBMdjdZM1Q=@66.163.117.245:443#%40SystemNebula
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0#%40SystemNebula
+ss://Masir_Sefid@83.228.227.31:443?security=reality&amp;encryption=none&amp;pbk=mK5Qt9W3gFxKZZpyc2lnDGxSSpdiE-0bFI4dqJXyEVI&amp;headerType=none&amp;fp=chrome&amp;spx=%2Fx9v13tGqXqfOiWp&amp;type=tcp&amp;sni=store.steampowered.com&amp;sid=082b5cbbd0d4f2fa#%40SystemNebula
+ss://Masir_Sefid@83.228.227.31:8443?security=reality&amp;encryption=none&amp;pbk=mK5Qt9W3gFxKZZpyc2lnDGxSSpdiE-0bFI4dqJXyEVI&amp;headerType=none&amp;fp=chrome&amp;spx=%2Fx9v13tGqXqfOiWp&amp;type=tcp&amp;sni=store.steampowered.com&amp;sid=082b5cbbd0d4f2fa#%40SystemNebula
+ss://Masir_Sefid@83.228.227.31:443?security=reality&amp;encryption=none&amp;pbk=mK5Qt9W3gFxKZZpyc2lnDGxSSpdiE-0bFI4dqJXyEVI&amp;headerType=none&amp;fp=chrome&amp;spx=%2Fx9v13tGqXqfOiWp&amp;typ…#%40SystemNebula
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@leviko-nl3475.shopingggg.ir:19999#%40SystemNebula
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@leviko-nl4569.shopingggg.ir:19999#%40SystemNebula
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@89.222.112.193:19999#%40SystemNebula
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@38.107.226.194:19999#%40SystemNebula
-ss://9aba0477-e6bf-4eac-80aa-34600bda63fb@Free.TheVPNMethod.com:8087?security=reality&amp;encryption=none&amp;pbk=7YBnzMzfJqc6fC8sN6Zz_6GphTDpJGv3GufKhyHwYFE&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=play.google.com&amp;sid=1eb4b6ba#%40SystemNebula
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@142.202.49.109:19999#%40SystemNebula
 ss://eyJ2IjoiMiIsInBzIjoi8J+HqPCfh6YgdC5tZS9WMnJheW5nVlBOIiwiYWRkIjoiMTg4LjExNC45Ni4xIiwicG9ydCI6IjQ0MyIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiItLS0iLCJob3N0Ijoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwicGF0aCI6Ii90cnV0aCIsInRscyI6InRscyIsInNuaSI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInBjcyI6IiIsInZjbiI6IiIsImVjaCI6IiIsInBxdiI6IiJ9#%40SystemNebula
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@67.220.73.133:19999#%40SystemNebula
@@ -16,7 +20,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@216.152.149.158:19999#%40SystemNebula
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A%3D@108.181.121.170:443#%40SystemNebula
 ss://06285b43-b428-4512-9e49-715154406d4a@bl3-mwscloud.msemse.ru:443?security=reality&amp;encryption=none&amp;pbk=yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=bl3-mwscloud.msemse.ru&amp;sid=bf1e9d96359b4450#%40SystemNebula
-ss://d685033d-1bc9-443a-ba10-e4b1ce9c3bd0@178.251.204.22:8443?security=reality&amp;encryption=none&amp;pbk=qTD5n8GkCYcA1bk4iUfstQvpIQKmfkGQB5o5Aq5RDD4&amp;headerType=none&amp;fp=chrome&amp;spx=%2F1e9c9ad108120f0&amp;type=tcp&amp;sni=i.s-microsoft.com&amp;sid=a301b593#%40SystemNebula
 ss://8892e34a-339b-4526-b88d-cf68c516231c@152.70.58.201:443?security=reality&amp;encryption=none&amp;pbk=Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.nvidia.com&amp;sid=52c723e0fad49689#%40SystemNebula
 ss://d74d5d6f-10a9-4681-af8b-15b283b8ea0d@95.38.38.61:444?security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;allowInsecure=0&amp;sni=185.71.219.47#%40SystemNebula
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA%3D%3D@201.11.239.224:1443#%40SystemNebula
@@ -25,6 +28,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?path=%2F&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=d23br0fn2cyr09.cloudfront.net&amp;fp=chrome&amp;type=httpupgrade&amp;allowInsecure=0&amp;sni=d23br0fn2cyr09.cloudfront.net#%40SystemNebula
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDcTFlWXc3YlVvdTdZeXE1d0tDVFRWQUtmMTVpSDNnWA%3D%3D@185.156.51.10:3030#%40SystemNebula
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@109.104.152.86:19999#%40SystemNebula
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@140.150.199.26:19999#%40SystemNebula
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@173.208.189.234:19999#%40SystemNebula
-ss://92571b53-235b-4590-9eec-0a14edc24228@91.108.151.166:443?security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;allowInsecure=0&amp;sni=198.105.123.184#%40SystemNebula
